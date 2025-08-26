@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pop Music</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="p-4">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <div class="logo">Pop</div>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre-pop">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#artistas">Artistas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" type="button" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" type="button" class="btn btn-primary fw-bold">A+</button>
+          <button id="diminuir-fonte" type="button" class="btn btn-primary fw-bold">A-</button>
+          <button id="alterna-contraste" type="button" class="btn btn-primary fw-bold"><i class="bi bi-shadows"></i></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section id="inicio" class="hero">
+      <div>
+        <h1>O Universo da Música Pop</h1>
+        <p class="lead">Ritmo, voz e estilo que marcam gerações</p>
+        <div class="hero-actions">
+          <a href="#galeria" class="btn-glow">Explorar Galeria</a>
+          <a href="#contato" class="btn-ghost">Fale comigo</a>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Show de música pop com luzes e multidão" class="hero-img">
+    </section>
+
+    <section id="sobre-pop" class="section">
+      <div class="card-decorator">
+        <div class="loyalt">SOBRE</div>
+        <h2>A Magia da Música Pop</h2>
+        <p class="section-sub">
+          A música pop nasceu da mistura de ritmos e inovação, conquistando palcos ao redor do mundo. Desde seus primórdios na década de 1950, artistas buscaram unir melodia, dança e estilo em apresentações únicas. Ícones como Michael Jackson revolucionaram performances com coreografias marcantes e iluminação inovadora, enquanto novos talentos como Taylor Swift, Ariana Grande e Beyoncé continuam a redefinir o cenário pop, conquistando fãs com shows grandiosos e experiências inesquecíveis. A história da música pop mostra como criatividade, marketing e interação com o público transformaram simples canções em fenômenos globais, deixando legados que inspiram gerações de músicos e fãs.
+        </p>
+      </div>
+      
+      <div class="row mt-5">
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="feature-card">
+            <h3>Origens</h3>
+            <p>O pop surgiu nos anos 1950 como uma fusão do rock and roll com outros gêneros populares. Artistas como Elvis Presley e The Beatles foram pioneiros em estabelecer as bases do que se tornaria a música popular moderna.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="feature-card">
+            <h3>Evolução</h3>
+            <p>Nos anos 1980, o pop incorporou sintetizadores e batidas eletrônicas. A década de 1990 viu o surgimento de boy bands e artistas pop com coreografias elaboradas. Nos anos 2000, a influência do R&B e hip-hop se tornou marcante.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="feature-card">
+            <h3>Características</h3>
+            <p>Geralmente possui estrutura verso-refrão, melodias cativantes e ênfase na produção. Letras frequentemente tratam de temas universais como amor, relacionamentos e celebração, buscando amplo apelo comercial.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="feature-card">
+            <h3>Influência Cultural</h3>
+            <p>O pop não é apenas um gênero musical, mas um fenômeno cultural que influencia moda, dança, linguagem e comportamento social. Artistas pop frequentemente se tornam ícones culturais além de sua música.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section">
+      <h2>Galeria em Destaque</h2>
+      <p class="section-sub">Momentos que definem a estética pop contemporânea</p>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80" alt="Show pop internacional com luzes e efeitos especiais">
+          <div class="cap">
+            <p>Show Pop Internacional</p>
+            <span class="chip">Show</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.G75QCmAzov53fDckowR0FQHaE5?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Festival de música com público vibrante">
+          <div class="cap">
+            <p>Festival de Música</p>
+            <span class="chip">Festival</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Cantor se apresentando no palco com luzes">
+          <div class="cap">
+            <p>Performance no Palco</p>
+            <span class="chip">Performance</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://th.bing.com/th/id/R.91ed4c6bfea1291bb289d4809cb65743?rik=66w3YQ2TH07TiA&pid=ImgRaw&r=0" alt="Estúdio de gravação profissional">
+          <div class="cap">
+            <p>Estúdio de Gravação</p>
+            <span class="chip">Studio</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="artistas" class="section">
+      <h2>Ícones da Música Pop</h2>
+      <p class="section-sub">Artistas que moldaram e continuam influenciando o gênero</p>
+      
+      <div class="grid grid-4 mt-4">
+        <div class="card artist-card">
+          <img src="https://64.media.tumblr.com/ab92906f366d21ecacd72b29dd02f0a3/tumblr_ouyayiT6ev1wytkugo2_1280.jpg" alt="Michael Jackson">
+          <h3>Michael Jackson</h3>
+          <p>Conhecido como o "Rei do Pop", começou sua carreira nos anos 1960 com os Jackson 5. Sua carreira solo explodiu na década de 1980 com o álbum "Thriller", o mais vendido de todos os tempos. Revolucionou a música pop com suas coreografias icônicas e videoclipes inovadores.</p>
+        </div>
+        
+        <div class="card artist-card">
+          <img src="https://i.ibb.co/ZzNKN1C8/upscaled.png" alt="Taylor Swift">
+          <h3>Taylor Swift</h3>
+          <p>Iniciou sua carreira na música country em 2006, mas transitou para o pop em 2014 com o álbum "1989". Conhecida por suas letras autobiográficas e narrativas, Swift se tornou uma das artistas mais influentes de sua geração, quebrando diversos recordes de vendas e streaming.</p>
+        </div>
+        
+        <div class="card artist-card">
+          <img src="https://people.com/thmb/zMBvA5JWZNWRZ5959k4nfczzlAM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(949x0:951x2)/beyonce-renaissance-movie-102623-tout-8070af78f50d45f4aa605b576f2ad5c5.jpg" alt="Beyoncé">
+          <h3>Beyoncé</h3>
+          <p>Começou sua carreira no final dos anos 1990 como vocalista do Destiny's Child. Em 2003, lançou seu primeiro álbum solo. Reconhecida por suas performances poderosas, vocal excepcional e mensagens de empoderamento, Beyoncé se estabeleceu como uma das artistas mais importantes do século XXI.</p>
+        </div>
+        
+        <div class="card artist-card">
+          <img src="https://media.cnn.com/api/v1/images/stellar/prod/230515101146-the-weeknd-121222.jpg?c=original" alt="The Weeknd">
+          <h3>The Weeknd</h3>
+          <p>Abel Tesfaye, conhecido como The Weeknd, surgiu em 2010 com mistério, lançando músicas anonimamente online. Seu estilo único que mistura R&B, pop e elementos eletrônicos rapidamente conquistou o mainstream. Seu álbum "After Hours" (2020) solidificou seu status como superastro pop global.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <h2>Entre em Contato</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="formulario">
+            <form>
+              <div class="mb-3">
+                <label for="nome" class="form-label">Nome</label>
+                <input type="text" id="nome" name="nome" class="form-control" placeholder="Seu nome completo">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="emaielex1231@gmail.com">
+              </div>
+              <div class="mb-4">
+                <label for="mensagem" class="form-label">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="7" class="form-control" placeholder="Escreva sua mensagem"></textarea>
+              </div>
+              <div class="d-flex gap-3 flex-wrap">
+                <button type="submit" class="btn-glow flex-grow-1">Enviar mensagem</button>
+                <a href="#inicio" class="btn-ghost flex-grow-1 text-center">Voltar ao início</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Acesse minhas redes</p>
+    <div class="mb-2">
+      <i class="bi bi-whatsapp"></i>
+      <i class="bi bi-instagram"></i>
+      <i class="bi bi-tiktok"></i>
+    </div>
+    <p class="mt-2">Programação Alura Livia - 2025 &copy;</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
